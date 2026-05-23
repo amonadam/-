@@ -86,11 +86,12 @@ QSP提供以下核心功能：
 
 ---
 
-## 系统架构
+### 整体框架
 
-```
 
-![Framework](./image/framework.png)
+
+![framework](./images/framework.png)
+
 
 
 ---
