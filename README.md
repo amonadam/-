@@ -90,7 +90,7 @@ QSP提供以下核心功能：
 
 
 
-![framework](./images/framework.png)
+![framework](./image/framework.png)
 
 
 
